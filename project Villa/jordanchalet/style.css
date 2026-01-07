@@ -1,0 +1,295 @@
+header {
+    color: red;
+    background-color :#e8f6ff;
+    padding: 1px;
+    color: plack;
+    border-radius: 10px;
+}
+h1{
+color: #006994;
+font-size: 45px;
+text-align: left;
+text-shadow: 3px 3px 10px rgba(0, 0, 0, 15);
+letter-spacing: 10px;
+margin: 20px;
+}
+
+.top-bar{
+background: color #e8f6ff;
+padding: 15px 20px;
+display:flex;
+justify-content: space-between;
+align-items: right;
+}
+
+.logo {
+
+    color: black;
+    margin: 0;
+}
+
+.nav{
+
+    list-style: none;
+    display: flex;
+    gap: 20px;
+
+}
+
+.nav a {
+
+    color: #006994;
+    text-decoration: none;
+    font-size: blod;
+
+}
+
+.nav a:hover {
+    opacity: 0.7;
+}
+
+h2{
+    color: #006994;
+
+}
+
+h5{
+    color:#006994;
+}
+.footer {
+    background-color: #e8f6ff;
+    
+    padding: 50px 20px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    flex-wrap: wrap;
+    
+}
+
+
+.card {
+    background: linear-gradient(135deg, #ffffff, #d0e8ff);
+    
+    padding: 25px;
+    border-radius: 15px;
+    
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+    
+    width: 30%;
+    min-width: 220px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    background: #357ABD;
+ }
+
+
+.footer-section h3 {
+    margin-bottom: 15px;
+    color: #006994;
+    font-size: 25px;
+}
+
+.footer-section p,
+.footer-section a {
+    color: #333;
+    font-size: 15px;
+    text-decoration: none;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section li {
+    margin-bottom: 8px;
+}
+
+.footer-section a:hover {
+    color: #006994;
+    text-decoration: underline;
+}
+.search-input {
+
+
+  width: 300px;
+  padding: 12px 15px;
+  border: 2px solid #006994;
+  border-right: none;
+  border-radius: 25px 0 0 25px;
+  outline: none;
+  font-size: 16px;
+  transition: all 0.3s;
+ justify-content: center;
+align-items: center;
+  }
+
+  .search-input:focus {
+      border-color: #00aaff;
+      box-shadow: 0 0 8px rgba(0, 170, 255, 0.3);
+  }
+
+  .search-btn {
+      padding: 12px 20px;
+      background-color: #006994;
+      color: white;
+      border: 2px solid #006994;
+      border-radius: 0 25px 25px 0;
+      cursor: pointer;
+      font-size: 16px;
+      transition: background-color 0.3s, transform 0.2s;
+  }
+
+  .search-btn:hover {
+      background-color: #00aaff;
+      transform: translateY(-2px);
+      
+  }
+
+ 
+ img {
+     transition: transform 0.3s ease;
+         
+     cursor: pointer;
+     
+ }
+
+ 
+ img:hover {
+     transform: scale(1.05);
+     
+ }
+
+ img {
+
+border-radius: 15px ;
+color: #333;
+ }
+
+ img {
+    width: 100%;
+    max-width: 500px;
+
+
+ }
+ img {
+
+    width: 100px;
+    height: auto;
+    display: block;
+    
+ }
+
+ @media (max-width: 768px){
+    .container{
+        padding: 10px;
+        flex-direction: column;
+    }
+ }
+
+ @media (min-width: 769px){
+    .container {
+        padding: 20px;
+        flex-direction: row;
+    }
+ }
+
+ img {
+    max-width: 100%;
+    width: auto;
+    height: auto;
+ }
+ 
+ img{
+    .container {
+        max-width: 1200px;
+        margin: auto;
+        padding: 20px;
+    
+    }
+ }
+ .menu-btn {
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+ }
+  
+ header {
+
+    max-width: 1300px;
+    margin: 20px auto;
+    background: #fff;
+    padding: 15px 25px;
+    border-radius: 20px;
+    justify-content: space-between;
+    
+ }
+ 
+header ul li a {
+    background: #4a90e2;
+    color: #fff;
+    padding: 8px 14px;
+    border-radius: 10px;
+    text-decoration: none;
+}
+
+ .main-header {
+     background-color: #a2d8fc;
+     color: white;
+     
+     padding: 20px 40px;
+     
+     display: flex;
+     
+     justify-content: space-between;
+     
+     align-items: center;
+     
+ }
+
+ .main-header nav a {
+     color: rgb(10, 40, 88);
+     text-decoration: none;
+     margin-left: 42px;
+     
+ }
+
+ .main-header nav a:hover {
+     text-decoration: underline;
+     
+ }
+ .site-header {
+     background: #fff;
+     border-bottom: 1px solid #eee;
+     position: sticky;
+     top: 0;
+     z-index: 1000;
+ }
+
+ .container {
+     max-width: 1100px;
+     margin: 0 auto;
+     padding: 12px 16px;
+     display: flex;
+     align-items: center;
+     justify-content: space-between;
+ }
+
+ .logo img {
+     display: block;
+     max-height: 150px;
+     width: auto;
+ }
+
+ .main-nav a {
+     margin-left: 18px;
+     text-decoration: none;
+     color: #333;
+ }

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>المراحعة والتقيمات العملاء</title>
+    <link rel="stylesheet" href="reviews.css">
+</head>
+<body>
+
+    <h2 align="center">مراجعة وتقيمات العملاء</h2>
+
+    <!-- تقييمات جاهزة -->
+    <table width="100%" cellpadding="8" border="0">
+        <tr>
+            <td>
+                ⭐⭐⭐⭐⭐ <strong>نوفل - عمان</strong>
+                <p>الخدمة ممتازة والشاليه كان نظيف ومرتب.</p>
+            </td>
+        </tr>
+
+        <tr>
+            <td>
+                ⭐⭐⭐⭐ <strong>حسين - عمان</strong>
+                <p>المكان جميل لكن يحتاج اهتمام بسيط بالمسبح.</p>
+            </td>
+        </tr>
+
+        <tr>
+            <td>
+                ⭐⭐⭐⭐⭐ <strong>عبود - السلط</strong>
+                <p>تجربة رائعة والمكان واسع ومريح.</p>
+            </td>
+        </tr>
+
+        <tr>
+            <td>
+                ⭐⭐⭐ <strong>محمود - الزرقاء</strong>
+                <p>السعر جيد لكن توقعت الشاليه أكبر.</p>
+            </td>
+        </tr>
+    </table>
+
+    <hr><br>
+
+    <!-- نموذج إضافة تقييم -->
+    <h3>أضف تقييمك:</h3>
+
+    <form>
+        <label>اسمك:</label><br>
+        <input type="text" name="name" size="40"><br><br>
+
+        <label>التقييم:</label><br>
+        <select name="rating">
+            <option value="1">⭐</option>
+            <option value="2">⭐⭐</option>
+            <option value="3">⭐⭐⭐</option>
+            <option value="4">⭐⭐⭐⭐</option>
+            <option value="5">⭐⭐⭐⭐⭐</option>
+        </select><br><br>
+
+        <label>رسالتك:</label><br>
+        <textarea name="message" rows="5" cols="40"></textarea><br><br>
+
+        <button type="submit">إرسال التقييم</button>
+    </form>
+
+</body>
+</html>
